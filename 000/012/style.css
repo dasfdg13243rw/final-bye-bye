@@ -1,0 +1,19 @@
+.container {
+    height: 600px;
+    width: 100%;
+    background-color: darkcyan;
+    display: flex;
+    /* flex-direction: column; Столб */
+    /* flex-direction: row; по-горизонтали  */
+    /* flex-direction: row-reverse; по-горизонтали но наоборот */
+    /* flex-direction: column-reverse; Столб но наоборот */
+    flex-direction: column-reverse; 
+    justify-content: center; /* Горизоталь */
+    align-items: end; /* Вертикаль */
+}
+.box {
+    background-color: yellowgreen;
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+}

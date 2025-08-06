@@ -1,0 +1,67 @@
+/* Обращение с одинаковым изменением */
+h1,h2 {
+    color: blue;
+    background-color: red;
+}
+
+a {
+    /* Декорация к тексту */
+    text-decoration: none;
+}
+/* Пседокласс который меняет состояние при наведении */
+h1:hover {
+    color: aqua;
+}
+/* Пседокласс который меняет состояние при нажатии или активации */
+input:active {
+    background-color: purple;
+}
+
+button:active {
+    background-color: blueviolet;
+}
+/* Псевдокласс который меняет состояние при отключении */
+input:disabled {
+    background-color: gray;
+    color: brown;
+}
+/* Обозночение к первому элементу */
+li:first-child {
+    color: red;
+}
+/* Обозночение к последнему элементу */
+li:last-child {
+    color: blue;
+}
+/* Обозночение к четным элементам */
+li:nth-child(2n) {
+    color: blue;
+}
+/* Обозночение к нечетным элементам */
+li:nth-child(2n+1) {
+    color: red;
+}
+/* Псевдоэлемент который менятет только первую букву */
+p::first-letter {
+    font-size: 30px;
+    color: springgreen;
+    background-color: black;
+}
+/* Псевдоэлемент который меняет только первое предложение текста */
+p::first-line {
+    color: yellow;
+    background-color: blanchedalmond;
+}
+/* Псевдоэлемент который добавляет что-то после класса */
+.element::before {
+    content: "🌠";
+}
+/* Псевдоэлемент который добавляет что-то до класса */
+.element::after {
+    content: "🌃";
+}
+/* Псевдоэлемент который изменяет выделениие параграфа */
+p::selection {
+    color: white;
+    background-color: yellowgreen;
+}

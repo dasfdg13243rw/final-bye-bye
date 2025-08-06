@@ -1,0 +1,38 @@
+ h1 {
+     color: blue;
+ }
+
+ p {
+     color: green;
+     font-weight: bold;
+     /* Расположение текста */
+     text-align: end;
+ }
+
+ .red {
+     color: red;
+ }
+
+ li {
+     font-size: 30px;
+ }
+
+ form {
+     color: blue;
+     background-color: white;
+     text-align: center;
+     border: solid;
+     font-style: italic;
+     text-decoration: dotted;
+     /* Ширина */
+     width: 400px;
+     /* Высота */
+     height: 300px;
+     /* Внутренний отступ */
+     padding: 20px;
+     font-size: 15px;
+ }
+
+ h2 {
+     color: red;
+ }

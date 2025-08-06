@@ -1,0 +1,16 @@
+.rar {
+    color: aqua;
+}
+/* Путь к id */
+#important {
+    color: yellow;
+}
+
+#box {
+    background-color: red;
+    height: 70px;
+    width: 70px;
+    padding: 5px 10px 15px 20px;
+    margin: 20px 10px;
+    border: 3px solid blue;  
+}

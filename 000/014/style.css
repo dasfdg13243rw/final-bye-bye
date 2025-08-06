@@ -1,0 +1,23 @@
+.card{
+    background-color: #8f97a1;
+    border-radius: 30px;
+    border: 5px solid black;
+    width: 640px;
+    display: flex;
+    gap: 45px;
+}
+img {
+    width: 225px;
+    height: 224px;
+    justify-content: left;
+    padding-left: 38px ;
+    padding-top: 68px;
+    padding-bottom: 68px;
+}
+.d {
+    justify-content: right;
+    flex-direction: column;
+    padding-top: 68px;
+    padding-right: 38px ;
+    padding-bottom: 68px;
+}
